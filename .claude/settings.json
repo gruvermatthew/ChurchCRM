@@ -1,0 +1,12 @@
+{
+  "model": "sonnet",
+  "effortLevel": "medium",
+  "env": {
+    "CLAUDE_CODE_SUBAGENT_MODEL": "haiku",
+    "MAX_THINKING_TOKENS": "8000"
+  },
+  "enabledPlugins": { "context-mode@context-mode": true },
+  "extraKnownMarketplaces": {
+    "context-mode": { "source": { "source": "github", "repo": "mksglu/context-mode" } }
+  }
+}
